@@ -1,0 +1,50 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+
+body { background: #f4f4f4; display: flex; justify-content: center; padding: 32px 16px; color: #222; }
+
+.box { background: #fff; width: 100%; max-width: 480px; border: 1px solid #ddd; border-radius: 6px; }
+
+.top-banner { padding: 20px 24px 16px; border-bottom: 1px solid #eee; }
+.top-banner h1 { font-size: 20px; color: #111; }
+.top-banner p { font-size: 13px; color: #666; margin-top: 4px; }
+
+.steps-bar { display: flex; gap: 6px; padding: 12px 24px; background: #fafafa; border-bottom: 1px solid #eee; }
+.tab { flex: 1; padding: 8px 4px; border: 1px solid #ccc; background: #fff; color: #555; border-radius: 4px; font-size: 12px; cursor: pointer; }
+.tab.active { background: #222; color: #fff; border-color: #222; }
+.tab.done { background: #eee; color: #222; }
+.tab:disabled { opacity: 0.45; cursor: not-allowed; }
+
+form, .receipt { padding: 22px 24px; }
+.step { border: none; display: none; }
+.step.active { display: block; }
+legend { font-size: 16px; font-weight: bold; margin-bottom: 14px; }
+
+label { display: block; font-size: 13px; font-weight: bold; margin-bottom: 5px; }
+input, select { width: 100%; padding: 9px 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px; }
+input:focus, select:focus { outline: none; border-color: #222; }
+input.bad, select.bad { border-color: #c00; }
+
+.hint { display: block; color: #555; font-size: 12px; margin-top: 4px; }
+.err { display: block; color: #c00; font-size: 12px; min-height: 16px; margin: 4px 0 8px; }
+
+.btns { display: flex; justify-content: space-between; margin-top: 14px; gap: 10px; }
+.btns.right { justify-content: flex-end; }
+.btn { padding: 9px 18px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px; cursor: pointer; }
+.primary { background: #222; color: #fff; border-color: #222; }
+.secondary { background: #f4f4f4; color: #222; }
+
+.card-item { border: 1px solid #ddd; padding: 12px; border-radius: 4px; margin-bottom: 12px; }
+.card-head { display: flex; justify-content: space-between; margin-bottom: 8px; font-weight: bold; font-size: 13px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+.edit-btn { background: none; border: none; color: #222; text-decoration: underline; font-size: 12px; cursor: pointer; }
+.row { display: flex; justify-content: space-between; font-size: 13px; padding: 3px 0; }
+
+.hidden { display: none; }
+.receipt h2 { font-size: 18px; margin-bottom: 8px; }
+.receipt p { font-size: 14px; margin-bottom: 16px; color: #444; }
+
+footer { text-align: center; padding: 12px; font-size: 12px; color: #777; border-top: 1px solid #eee; }
+
+@media (max-width: 480px) {
+  .steps-bar { flex-wrap: wrap; }
+  .tab { flex: 1 1 45%; }
+}
